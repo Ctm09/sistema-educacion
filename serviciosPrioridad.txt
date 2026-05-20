@@ -1,0 +1,3 @@
+Sofia Ramirez;Solicitud de cambio de carrera;Cambio de carrera antes del inicio del semestre;2;2
+falcao;prblema;problema de carga;3;4
+Rafael Sanchez;Solicitud de pago fraccionado;Necesita dividir pago de matricula en cuotas;3;3

@@ -1,0 +1,6 @@
+Matricula eliminada - Alumno: Edson Duberly (-- Selccionar --) - Curso: PSICOLOGIA - Fecha: 03/12/2024 12:11:03
+Matricula eliminada - Alumno: Maria Lucia (ALU003) - Curso: MATEMATICAS - Fecha: 13/11/2024 13:05:51
+Nueva matrícula - Alumno: Maria Lucia (ALU003) - Curso: LITERATURA - Fecha: 13/11/2024 13:05:30
+Nueva matrícula - Alumno: Maria Lucia (ALU003) - Curso: MATEMATICAS - Fecha: 13/11/2024 13:05:11
+Nueva matrícula - Alumno: Edson Duberly (-- Selccionar --) - Curso: PSICOLOGIA - Fecha: 18/11/2024 09:58:33
+Nueva matrícula - Alumno: Jose Gonzalo (ALU023) - Curso: PSICOLOGIA - Fecha: 20/07/2025 17:09:12

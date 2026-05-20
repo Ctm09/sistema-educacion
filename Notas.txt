@@ -1,0 +1,7 @@
+6
+ALU017,Jose Manuel,Chavez Ramos,48012345,11.30
+ALU016,Daniela Isabel,Paredes Quintana,46901234,12.90
+ALU007,Brandon Margarito,Inga Vega,43891234,16.00
+ALU002,Juan Pedro,Gomez,02767239,17.00
+ALU004,Marta Juana,Peralta Nizama,47761134,17.00
+ALU005,Ana Beatriz,Ramos Diaz,40234567,18.00

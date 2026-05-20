@@ -1,0 +1,23 @@
+ALU001,Edson Duberly,More Anton,49070853,18,943943275  
+ALU002,Juan Pedro,Gomez,02767239,20,971131689  
+ALU003,Maria Lucia,Perez Garcia,47891234,19,914567890
+ALU004,Marta Juana,Peralta Nizama,47761134,19,910967890    
+ALU005,Ana Beatriz,Ramos Diaz,40234567,22,987654321  
+ALU006,Sofia Margarita,Torres Vega,43891234,18,912345678
+ALU007,Brandon Margarito,Inga Vega,43891234,18,912345678    
+ALU008,Lucia Fernanda,Garcia Ramirez,48765432,20,921478365  
+ALU009,Ricardo Javier,Morales Fuentes,42345678,21,934567891  
+ALU010,Elena Isabel,Sanchez Herrera,40987654,19,956783412  
+ALU011,Carlos Eduardo,Lopez Castillo,41789023,20,965432187  
+ALU012,Valeria Patricia,Ruiz Paredes,42134567,18,978345612  
+ALU013,Fernando Diego,Salazar Peña,43567891,22,964217389  
+ALU014,Adriana Carolina,Cruz Ortiz,44678901,19,972345698  
+ALU015,Luis Alberto,Vega Flores,45890123,21,987612345  
+ALU016,Daniela Isabel,Paredes Quintana,46901234,20,965431278  
+ALU017,Jose Manuel,Chavez Ramos,48012345,22,975634812  
+ALU018,Andrea Fernanda,Llanos Jimenez,49123456,18,985467312  
+ALU019,Gabriel Antonio,Reyes Torres,45098765,21,953476821  
+ALU020,Melissa Victoria,Martinez Lopez,47098712,19,974563812  
+ALU021,Sebastian Alejandro,Garcia Rivera,48023467,20,986754321  
+ALU022,Florencia Elena,Rojas Diaz,46012345,22,967123456  
+ALU023,Jose Gonzalo,Torres Mendez,72263436,20,943792112

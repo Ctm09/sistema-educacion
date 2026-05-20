@@ -1,0 +1,11 @@
+Juan Perez;Consulta sobre horario;Consulta sobre el horario de clases del semestre actual.
+Maria Garcia;Solicitud de certificado;Solicitud de certificado de notas del semestre pasado.
+Carlos Torres;Consulta de cursos;Pregunta sobre cursos disponibles para el proximo semestre.
+Ana Lopez;Cambio de direccion;Actualizacion de direccion de residencia en el sistema.
+Luis Martinez;Consulta de becas;Consulta general sobre los requisitos para acceder a una beca.
+Beatriz Gomez;Solicitud de tutoria;Solicitud de asignacion de tutor academico para materias de primer año.
+Pedro Jimenez;Informacion sobre biblioteca;Consulta sobre horarios de la biblioteca.
+Sofia Ramirez;Consulta sobre actividades;Consulta sobre actividades extracurriculares de este semestre.
+Rafael Sanchez;Solicitud de transporte;Consulta sobre disponibilidad de transporte estudiantil.
+Lucia Moreno;Cambio de correo electronico;Actualizacion de correo electronico en el sistema.
+Edson;Consulta de carrera;Carreras

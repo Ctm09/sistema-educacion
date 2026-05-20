@@ -1,0 +1,42 @@
+P001,Papel Higienico,LimpiaBien,1000,Limpieza
+P002,Jabon de Manos,LimpiaBien,200,Limpieza
+P003,Alcohol en Gel,LimpiaBien,150,Limpieza
+P004,Toallas de Papel,LimpiaBien,300,Limpieza
+P005,Lapices,EscribeMas,1000,Papeleria
+P006,Boligrafos,OfficeCo,1200,Papeleria
+P007,Cuadernos,OfficeCo,500,Papeleria
+P008,Resaltadores,EscribeMas,400,Papeleria
+P009,Hojas de Papel A4,OfficeCo,2000,Papeleria
+P010,Carpetas,EscribeMas,500,Papeleria
+P011,Grapadora,OfficeCo,50,Oficina
+P012,Grapas,OfficeCo,3000,Oficina
+P013,Pizarras Blancas,MueblesPlus,30,Oficina
+P014,Borradores para Pizarra,EscribeMas,150,Oficina
+P015,Proyector,TechWorld,20,Electronica
+P016,Cable HDMI,TechWorld,50,Electronica
+P017,Computadora de Escritorio,TechWorld,30,Electronica
+P018,Monitor,TechWorld,40,Electronica
+P019,Laptop,TechWorld,25,Electronica
+P020,Tablet,TechWorld,15,Electronica
+P021,Impresora Multifuncion,LaserJet,10,Electronica
+P022,Cartuchos de Tinta,LaserJet,60,Electronica
+P023,Extintor de Incendios,Seguridades,25,Seguridad
+P024,Guantes Desechables,LimpiaBien,500,Limpieza
+P025,Desinfectante,LimpiaBien,300,Limpieza
+P026,Mascarillas Desechables,SaludCo,1000,Limpieza
+P027,Toners para Impresora,LaserJet,40,Electronica
+P028,Router de Internet,TechWorld,10,Electronica
+P029,Escobas,LimpiaBien,100,Limpieza
+P030,Trapeadores,LimpiaBien,80,Limpieza
+P031,Sillas para Oficina,MueblesPlus,100,Oficina
+P032,Mesas de Reunion,MueblesPlus,10,Oficina
+P033,Marcadores para Pizarra,EscribeMas,500,Papeleria
+P034,Cargadores Universales,TechWorld,50,Electronica
+P035,Cajas de Archivo,OfficeCo,200,Oficina
+P036,Papel de Empaque,OfficeCo,150,Oficina
+P037,Extensiones Electricas,TechWorld,80,Electronica
+P038,Proyectores Portatiles,TechWorld,15,Electronica
+P039,Lamparas de Escritorio,OfficeCo,60,Oficina
+P040,Dispensadores de Agua,MueblesPlus,20,Oficina
+P041,Calculadora cASIO plus,Casio,40,Oficina
+P042,Mesa,sac,10,Material
